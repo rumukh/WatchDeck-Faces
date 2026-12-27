@@ -8,6 +8,78 @@
       "aod": "lcars-01/aod.png",
       "package": "lcars-01/watchface.zpk",
       "sha256": "4f9b229ce640debda9ef55f3972a2383a3c2408c10023748ce20fd24c30a67c3"
+    },
+    {
+      "title": "Orbit 02",
+      "version": "1.0.0",
+      "preview": "orbit-02/preview.png",
+      "aod": "orbit-02/aod.png",
+      "package": "orbit-02/watchface.zpk",
+      "sha256": "c029836e9d06248c0df36755b469d2685b0f9b7f18a059df60a9ec18d85f3aba"
+    },
+    {
+      "title": "Stack 03",
+      "version": "1.0.0",
+      "preview": "stack-03/preview.png",
+      "aod": "stack-03/aod.png",
+      "package": "stack-03/watchface.zpk",
+      "sha256": "e892dd3d33b61e455b330347e14eb787a3dd3ba6cc49c0ade5214bdbe324dcdd"
+    },
+    {
+      "title": "Tactical 04",
+      "version": "1.0.0",
+      "preview": "tactical-04/preview.png",
+      "aod": "tactical-04/aod.png",
+      "package": "tactical-04/watchface.zpk",
+      "sha256": "47b14911e33cf8b0ddead3c12e14a12f6e913f06fb675e9d6abd9bf1679b08bd"
+    },
+    {
+      "title": "HUD 05",
+      "version": "1.0.0",
+      "preview": "hud-05/preview.png",
+      "aod": "hud-05/aod.png",
+      "package": "hud-05/watchface.zpk",
+      "sha256": "575f053328140cdafb6c5bbf51a2a95210500c86594e65e65ae525ba62431900"
+    },
+    {
+      "title": "Minimal 06",
+      "version": "1.0.0",
+      "preview": "minimal-06/preview.png",
+      "aod": "minimal-06/aod.png",
+      "package": "minimal-06/watchface.zpk",
+      "sha256": "423fb05d2d597856a4f243f1ba87ed8ad22d95a22a869c3f6148ab4ea845703f"
+    },
+    {
+      "title": "Dashboard 07",
+      "version": "1.0.0",
+      "preview": "dashboard-07/preview.png",
+      "aod": "dashboard-07/aod.png",
+      "package": "dashboard-07/watchface.zpk",
+      "sha256": "81dc1203c4a7b00a6039da9dbf28b2fef1a2dcf694f1b89def3f3db46273ba80"
+    },
+    {
+      "title": "LCD 08",
+      "version": "1.0.0",
+      "preview": "lcd-08/preview.png",
+      "aod": "lcd-08/aod.png",
+      "package": "lcd-08/watchface.zpk",
+      "sha256": "21337a04a743035e4b6a53a3aa05c17ee5f3cb3fe81afa119150278d38aea64a"
+    },
+    {
+      "title": "Nixie 09",
+      "version": "1.0.0",
+      "preview": "nixie-09/preview.png",
+      "aod": "nixie-09/aod.png",
+      "package": "nixie-09/watchface.zpk",
+      "sha256": "a6987d9ce2b414dd617cd9672793e3fe72210cefb1181647b415f9ff68c2e28d"
+    },
+    {
+      "title": "VFD 10",
+      "version": "1.0.0",
+      "preview": "vfd-10/preview.png",
+      "aod": "vfd-10/aod.png",
+      "package": "vfd-10/watchface.zpk",
+      "sha256": "e6727fdeb23c42283f0fa14212a58ae4e853607bea4f9f0d77c85d26033ca560"
     }
   ]
 }

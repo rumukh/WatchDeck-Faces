@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "faces": [
+    {
+      "title": "LCARS 01",
+      "version": "1.0.1",
+      "preview": "lcars-01/preview.png",
+      "aod": "lcars-01/aod.png",
+      "package": "lcars-01/watchface.zpk",
+      "sha256": "4f9b229ce640debda9ef55f3972a2383a3c2408c10023748ce20fd24c30a67c3"
+    }
+  ]
+}
